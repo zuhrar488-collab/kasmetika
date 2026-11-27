@@ -1,0 +1,51 @@
+:root{--pearl:#FAF6F8;--plum:#2B1233;--peony:#C2255C;--mist:#EBE1F1;--sage:#9DB8A5;
+--serif:'Bodoni Moda',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);background:var(--pearl);color:var(--plum);line-height:1.6}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--peony);outline-offset:3px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw}
+.logo{font-family:var(--serif);font-size:1.5rem;font-weight:700}
+.top nav a{margin-left:24px;font-weight:500}
+.hero{padding:6vw 5vw 5vw;max-width:1100px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,8vw,6.5rem);line-height:1.02;letter-spacing:-.02em;max-width:12ch}
+.hero p{max-width:46ch;margin:24px 0;font-size:1.1rem}
+.shades{display:flex;margin:32px 0}
+.shades i{width:clamp(48px,9vw,96px);aspect-ratio:1;border-radius:50%;margin-right:-14px;border:4px solid var(--pearl);animation:pop .7s both cubic-bezier(.2,1.4,.4,1);transition:transform .25s}
+.shades i:hover{transform:translateY(-10px)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--plum);color:var(--pearl);padding:14px 28px;border-radius:999px;font:700 1rem var(--sans)}
+.btn:hover{background:var(--peony)}
+.btn.light{background:var(--pearl);color:var(--plum)}
+.catalog{padding:60px 5vw}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,4vw,3rem);margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.chip{border:1.5px solid var(--plum);background:none;padding:8px 18px;border-radius:999px;cursor:pointer;font:500 .95rem var(--sans);color:var(--plum)}
+.chip[aria-pressed=true]{background:var(--plum);color:var(--pearl)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px}
+.card{display:flex;flex-direction:column}
+.tile{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;display:grid;place-items:center;font-size:4rem;position:relative;overflow:hidden}
+.tile::after{content:"";position:absolute;inset:auto -20% -35% -20%;height:60%;background:rgba(255,255,255,.28);border-radius:50%}
+.tile span{position:relative;z-index:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.card h3{font-family:var(--serif);font-weight:500;font-size:1.25rem;margin:16px 0 4px}
+.card p{font-size:.92rem;flex:1}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.price{font-weight:700}
+.ask{border:1.5px solid var(--peony);color:var(--peony);background:none;border-radius:999px;padding:6px 14px;cursor:pointer;font:700 .85rem var(--sans)}
+.ask:hover{background:var(--peony);color:#fff}
+.botband{background:var(--plum);color:var(--pearl);padding:70px 5vw;display:grid;gap:12px;justify-items:start}
+.botband p{max-width:44ch;margin-bottom:12px}
+footer{padding:30px 5vw;font-size:.9rem}
+.chat-fab{position:fixed;right:20px;bottom:20px;border:0;background:var(--peony);color:#fff;padding:14px 22px;border-radius:999px;font:700 1rem var(--sans);cursor:pointer;box-shadow:0 8px 24px rgba(194,37,92,.4)}
+.chat{position:fixed;right:20px;bottom:20px;width:min(380px,calc(100vw - 40px));height:min(540px,80vh);background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(43,18,51,.3);display:flex;flex-direction:column;overflow:hidden}
+.chat[hidden]{display:none}
+.chat-head{display:flex;justify-content:space-between;padding:14px 18px;background:var(--mist)}
+.chat-head button{border:0;background:none;cursor:pointer;font-size:1.1rem}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;font-size:.95rem}
+.m.bot{background:var(--mist);border-bottom-left-radius:4px}
+.m.me{background:var(--plum);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.send{display:flex;gap:8px;padding:12px;border-top:1px solid var(--mist)}
+.send input{flex:1;padding:10px 14px;border:1.5px solid var(--mist);border-radius:999px;font:inherit}
+.send button{border:0;background:var(--peony);color:#fff;padding:0 18px;border-radius:999px;font-weight:700;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

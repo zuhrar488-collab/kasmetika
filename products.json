@@ -1,0 +1,10 @@
+[
+ {"id":1,"nom":"Velvet Lab lab bo'yog'i","brend":"Lola Beauty","turkum":"Lab","narx":89000,"rang":"#B3173F","emoji":"💄","tavsif":"Mat, 8 soatgacha turadi. Chuqur olcha rangi, lablarni quritmaydi."},
+ {"id":2,"nom":"Rose Gloss yaltiroq","brend":"Lola Beauty","turkum":"Lab","narx":59000,"rang":"#E8869B","emoji":"💋","tavsif":"Yengil pushti yaltiroq. Tarkibida E vitamini va argan yog'i bor."},
+ {"id":3,"nom":"Silk Skin tonal krem","brend":"Lola Beauty","turkum":"Yuz","narx":149000,"rang":"#E2B79A","emoji":"✨","tavsif":"Tabiiy ko'rinish beruvchi yengil tonal. SPF 20, 6 xil ton."},
+ {"id":4,"nom":"Dew Drop gidratsiya serumi","brend":"Lola Care","turkum":"Teri parvarishi","narx":179000,"rang":"#8FC7C2","emoji":"💧","tavsif":"Gialuron kislotali serum. Quruq va normal teri uchun, ertalab va kechqurun."},
+ {"id":5,"nom":"Calm Clay yuz niqobi","brend":"Lola Care","turkum":"Teri parvarishi","narx":99000,"rang":"#A9B79A","emoji":"🌿","tavsif":"Yog'li va aralash teri uchun loy niqob. Haftasiga 1–2 marta."},
+ {"id":6,"nom":"Sun Shield quyoshdan himoya","brend":"Lola Care","turkum":"Teri parvarishi","narx":129000,"rang":"#F2C879","emoji":"☀️","tavsif":"SPF 50, yog'li qoldiq qoldirmaydi, makiyaj ostiga mos."},
+ {"id":7,"nom":"Lilac Dream ko'z soyasi palitrasi","brend":"Lola Beauty","turkum":"Ko'z","narx":139000,"rang":"#9B7BC4","emoji":"🎨","tavsif":"12 ta ohang: mat va yaltiroq. Kunlik va kechki makiyaj uchun."},
+ {"id":8,"nom":"Lash Lift tush","brend":"Lola Beauty","turkum":"Ko'z","narx":79000,"rang":"#3B2A3F","emoji":"👁️","tavsif":"Kipriklarni uzaytiradi va buradi. Suvga chidamli emas, oson yuviladi."}
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lola Beauty — kosmetika do'koni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">Lola Beauty</a>
+  <nav><a href="#katalog">Katalog</a><a href="#bot">Telegram bot</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Teringiz o'z rangida porlasin</h1>
+  <p>Lab, yuz, ko'z va teri parvarishi — barchasi bir joyda. Qaysi biri sizga mosligini AI maslahatchi aytib beradi.</p>
+  <div class="shades" id="shades" aria-hidden="true"></div>
+  <button class="btn" id="askHero">AI'dan maslahat so'rash</button>
+</section>
+
+<section id="katalog" class="catalog">
+  <h2>Katalog</h2>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="bot" class="botband">
+  <h2>Telegramda ham yonimizdamiz</h2>
+  <p>Botga savol yozing — u mahsulot tanlab beradi va narxini aytadi.</p>
+  <a class="btn light" id="botLink" href="https://t.me/" target="_blank" rel="noopener">Botni ochish</a>
+</section>
+
+<footer>© Lola Beauty</footer>
+
+<button class="chat-fab" id="fab" aria-label="AI maslahatchi">💬 AI maslahatchi</button>
+<aside class="chat" id="chat" hidden>
+  <div class="chat-head"><b>AI maslahatchi</b><button id="close" aria-label="Yopish">✕</button></div>
+  <div class="msgs" id="msgs"><div class="m bot">Salom! Teri turingiz yoki xohishingizni yozing, mos mahsulot topib beraman.</div></div>
+  <div class="send"><input id="inp" placeholder="Masalan: quruq teri uchun nima olay?"><button id="go">Yuborish</button></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
