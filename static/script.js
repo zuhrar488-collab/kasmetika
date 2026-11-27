@@ -1,5 +1,5 @@
 // Telegram bot nomini shu yerga yozing (@ belgisiz), masalan: "lola_beauty_bot"
-const BOT_USERNAME = "";
+const BOT_USERNAME = "lola_beauty_uz_bot";
 
 const $ = id => document.getElementById(id);
 const som = n => n.toLocaleString("ru-RU") + " so'm";

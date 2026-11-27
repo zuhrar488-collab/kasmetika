@@ -32,7 +32,7 @@ async def xabar(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     ctx.user_data["tarix"] = tarix[-12:]
     await update.message.reply_text(javob)
 
-def main():
+async def main():
     token = os.getenv("TELEGRAM_BOT_TOKEN")
     if not token:
         raise SystemExit(".env fayliga TELEGRAM_BOT_TOKEN ni yozing")
@@ -40,8 +40,19 @@ def main():
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("katalog", katalog_buyrugi))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, xabar))
-    print("Bot ishga tushdi...")
-    app.run_polling()
+    await app.initialize()
+    await app.start()
+    await app.updater.start_polling()
+    print("Bot ishga tushdi... (to'xtatish: Ctrl+C)")
+    try:
+        await asyncio.Event().wait()
+    finally:
+        await app.updater.stop()
+        await app.stop()
+        await app.shutdown()
 
 if __name__ == "__main__":
-    main()
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        pass
